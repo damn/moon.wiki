@@ -13,12 +13,12 @@ It has the following components after starting the application:
 * [:context/properties](https://github.com/damn/core/wiki/Home/_edit#contextproperties): All properties items, this, that,
 * [:context/state](https://github.com/damn/core/wiki/Home/_edit#contextstate): Reference for GUI
 
-# :context/assets: Loads textures and sound files.
-# :context/config 
-# :context/graphics
-# :context/screens
-# :context/tiled-map-renderer
-# :context/vis-ui
-# :context/properties
-# :context/state
+## :context/assets: Loads textures and sound files.
+## :context/config 
+## :context/graphics
+## :context/screens
+## :context/tiled-map-renderer
+## :context/vis-ui
+## :context/properties
+## :context/state
 
