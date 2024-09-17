@@ -14,8 +14,27 @@ It has the following components after starting the application:
 * [:context/state](https://github.com/damn/core/wiki#contextstate): Reference for GUI
 
 ## :context/assets
+
+* asset-manager
+* sound-files
+* texture-files
+
 ## :context/config
+
+* tag
+* config
+
 ## :context/graphics
+
+* batch
+* cursors
+* default-font
+* gui-view
+* world-view
+* unit-scale
+* shape-drawer
+* shape-drawer-texture
+
 ## :context/screens
 ## :context/tiled-map-renderer
 ## :context/vis-ui
