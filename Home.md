@@ -13,8 +13,8 @@ It has the following components after starting the application:
 * [:context/properties](https://github.com/damn/core/wiki#contextproperties): All properties items, this, that,
 * [:context/state](https://github.com/damn/core/wiki#contextstate): Reference for GUI
 
-## :context/assets: Loads textures and sound files.
-## :context/config 
+## :context/assets
+## :context/config
 ## :context/graphics
 ## :context/screens
 ## :context/tiled-map-renderer
