@@ -1,9 +1,9 @@
 # core.app
 
 * ns require: 
-core.component 
-core.context
-components.context.properties
+  * [core.component](https://github.com/damn/core/wiki/core.component) 
+  * core.context
+  * components.context.properties
 
 * def state
 
