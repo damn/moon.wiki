@@ -13,7 +13,7 @@ Loads sounds and images.
 
 | Key           | Value         |
 | ------------- | ------------- |
-| `:asset-manager`  | [com.badlogic.gdx.assets.AssetManager](https://javadoc.io/doc/com.badlogicgames.gdx/gdx/latest/com/badlogic/gdx/assets/AssetManager.html)  |
+| `:manager`  | [com.badlogic.gdx.assets.AssetManager](https://javadoc.io/doc/com.badlogicgames.gdx/gdx/latest/com/badlogic/gdx/assets/AssetManager.html)  |
 | `:sound-files`  | Asset paths as strings  |
 | `:texture-files`  | Asset paths as strings  |
 </details>
