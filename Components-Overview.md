@@ -22,8 +22,12 @@
 
 * `core.tx/do!`
 
-# effect
-## effect.entity
+# effect & effect.entity
+
+* data
+* info-text (=> where else? )
+* effect systems
+* tx/do!
 
 # op
 
