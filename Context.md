@@ -34,12 +34,33 @@ Sets dev or production config.
 
 </details>
 
-## [:context/graphics](https://github.com/damn/core/wiki#contextgraphics): ?
+## `:context/graphics`
+
+Type: `core.graphics/Graphics` record
+
+<details>
+<summary> Data </summary>
+
+| Key           | Value         |
+| ------------- | ------------- |
+| `:batch` | com.badlogic.gdx.graphics.g2d.SpriteBatch |
+| `:shape-drawer` | space.earlygrey.shapedrawer.ShapeDrawer |
+| `:gui-view` | see view |
+| `:world-view` | see view |
+| `:default-font` | com.badlogic.gdx.graphics.g2d.BitmapFont |
+| `:unit-scale` | number |
+| `:cursors` | Map of cursor-key to com.badlogic.gdx.graphics.Cursor |
+
+</details>
+
+
+
 ## [:context/screens](https://github.com/damn/core/wiki#contextscreens): Different screens like main-menu, options, etc.
 ## [:context/tiled-map-renderer](https://github.com/damn/core/wiki#contexttiled-map-renderer): Allows rendering of ... (unneceessary to mention?)
 ## [:context/vis-ui](https://github.com/damn/core/wiki#contextvisui): Loads GUI library skin
 ## [:context/properties](https://github.com/damn/core/wiki#contextproperties): All properties items, this, that,
 ## [:context/state](https://github.com/damn/core/wiki#contextstate): Reference for GUI
+
 
 
 
