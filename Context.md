@@ -9,7 +9,6 @@ It has the following components after starting the application:
 Loads sounds and images.
 
 <details>
-
 <summary> Data </summary>
 
 | Key           | Value         |
@@ -19,8 +18,22 @@ Loads sounds and images.
 | `:texture-files`  | Asset paths as strings  |
 </details>
 
-## [:context/assets](https://github.com/damn/core/wiki#contextassets): Loads textures and sound files.
-## [:context/config](https://github.com/damn/core/wiki#contextconfig): Sets dev or production mode
+## `:context/config`
+
+Sets dev or production config.
+
+<details>
+<summary> Data </summary>
+
+| Key           | Value         |
+| ------------- | ------------- |
+| `:debug-options?` | boolean |
+| `:debug-window?` | boolean |
+| `:map-editor?` | boolean |
+| `:property-editor?` | boolean |
+
+</details>
+
 ## [:context/graphics](https://github.com/damn/core/wiki#contextgraphics): ?
 ## [:context/screens](https://github.com/damn/core/wiki#contextscreens): Different screens like main-menu, options, etc.
 ## [:context/tiled-map-renderer](https://github.com/damn/core/wiki#contexttiled-map-renderer): Allows rendering of ... (unneceessary to mention?)
