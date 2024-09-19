@@ -1,3 +1,23 @@
+# components/
+
+* required at core.app/-main
+* only doing defcomponent & extend-type
+
+# context
+
+* Requires `:data` as it is set in app/context properties
+* Supports `component/create` and `component/destroy`
+
+# entity
+
+* `component/create`, `component/info-text`
+* `entity/*` systems
+* `:data` for those placed in edn
+
+# tx
+
+* `core.tx/do!`
+
 
 # nil
 * :active-skill  
@@ -49,7 +69,7 @@
 * :world-view  
 * :world-width  
 
-# app
+# app > this just data?
 * :app/context  
 * :app/lwjgl3  
 
@@ -76,13 +96,7 @@
 # components.screens.world
 * :components.screens.world/sub-screen  
 
-# context
-* :context/assets  
-* :context/config  
-* :context/graphics  
-* :context/screens  
-* :context/tiled-map-renderer  
-* :context/vis-ui  
+
 
 # creature
 * :creature/level  
@@ -112,29 +126,8 @@
 * :effect.entity/spiderweb  
 * :effect.entity/stun  
 
-# entity
-* :entity/animation  
-* :entity/body  
-* :entity/clickable  
-* :entity/delete-after-animation-stopped?  
-* :entity/delete-after-duration  
-* :entity/destroy-audiovisual  
-* :entity/faction  
-* :entity/id  
-* :entity/image  
-* :entity/inventory  
-* :entity/line-render  
-* :entity/modifiers  
-* :entity/mouseover?  
-* :entity/movement  
-* :entity/player?  
-* :entity/projectile-collision  
-* :entity/skills  
-* :entity/state  
-* :entity/stats  
-* :entity/string-effect  
-* :entity/temp-modifier  
-* :entity/uid  
+
+
 
 # item
 * :item/modifiers  
