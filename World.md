@@ -1,3 +1,0 @@
-* grid
-* Tiled map
-* Entities
