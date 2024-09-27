@@ -1,6 +1,6 @@
 # 🖥️ Application
 
-### `app-state`
+* `app-state`
 
 <details>
 <summary> Doc </summary>
