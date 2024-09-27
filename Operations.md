@@ -1,1 +1,0 @@
-* modifier/effect stat
