@@ -1,7 +1,7 @@
 
 # context
 * ` :context/assets `  
- `:doc`
+   * `:doc`
 ```clojure
 On create recursively searches resources folder for all sounds and images with wav, and png, bmp.
 and loads those assets.
@@ -11,61 +11,61 @@ Example data:
  :image-file-extensions #{"png" "bmp"},
  :sound-file-extensions #{"wav"}}
 ```
-`:data`
+  * `:data`
 ```clojure
 :some
 ```
-`:params`
+  * `:params`
 ```clojure
 {"->mk" [_ _ctx]}
 ```
 
 * ` :context/config `  
- `:data`
+   * `:data`
 ```clojure
 [:map [:tag :configs]]
 ```
-`:params`
+  * `:params`
 ```clojure
 {"->mk" [_ _ctx]}
 ```
 
 * ` :context/graphics `  
- `:data`
+   * `:data`
 ```clojure
 [:map [:cursors :default-font :views]]
 ```
-`:params`
+  * `:params`
 ```clojure
 {"->mk" [_ _ctx], "destroy!" [[_ {:keys [batch shape-drawer-texture default-font cursors]}]]}
 ```
 
 * ` :context/screens `  
- `:data`
+   * `:data`
 ```clojure
 :some
 ```
-`:params`
+  * `:params`
 ```clojure
 {"->mk" [_ ctx], "destroy!" [_]}
 ```
 
 * ` :context/tiled-map-renderer `  
- `:data`
+   * `:data`
 ```clojure
 :some
 ```
-`:params`
+  * `:params`
 ```clojure
 {"->mk" [_ _ctx]}
 ```
 
 * ` :context/vis-ui `  
- `:data`
+   * `:data`
 ```clojure
 [:enum [:skin-scale/x1 :skin-scale/x2]]
 ```
-`:params`
+  * `:params`
 ```clojure
 {"->mk" [_ _ctx], "destroy!" [_]}
 ```
