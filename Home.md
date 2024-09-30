@@ -6,7 +6,7 @@ Args?
 ??
 What is there and how do I create this?
 
-```
+``` clojure
 (def-attributes
   :fps          :nat-int
   :full-screen? :boolean
@@ -30,6 +30,16 @@ What is there and how do I create this?
             :app/context]
    :overview {:title "Apps" ; - only 1 ? - no overview - ?
               :columns 10}})
+
+So:
+{:app/lwjgl3
+              {:title "Core",
+               :width 1440
+               :height 900,
+               :full-screen? false,
+               :fps 60}
+:app/context { .??.. }
+}
 
 ```
 
