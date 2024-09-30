@@ -2,7 +2,10 @@
 # context
 * ` :context/assets `  
 ```clojure
- {:data :some, :params {"->mk" [_ _ctx]}}
+ {:doc
+ "On create recursively searches resources folder for all sounds and images with wav, and png, bmp.\n        and loads those assets.\n\n        Example data:\n        {:folder \"resources/\",\n         :image-file-extensions #{\"png\" \"bmp\"},\n         :sound-file-extensions #{\"wav\"}}",
+ :data :some,
+ :params {"->mk" [_ _ctx]}}
  
 ```
 * ` :context/config `  
