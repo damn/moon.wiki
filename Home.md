@@ -4,7 +4,7 @@
 Args?
 `properties.edn`
 ??
-What is there and how do I create this?
+What is there and how do I create this? => No components documentation !
 
 ``` clojure
 (def-attributes
