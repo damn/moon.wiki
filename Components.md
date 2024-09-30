@@ -3,12 +3,12 @@
 * ` :context/assets `  
 ```clojure
  On create recursively searches resources folder for all sounds and images with wav, and png, bmp.
-        and loads those assets.
+and loads those assets.
 
-        Example data:
-        {:folder "resources/",
-         :image-file-extensions #{"png" "bmp"},
-         :sound-file-extensions #{"wav"}} 
+Example data:
+{:folder "resources/",
+ :image-file-extensions #{"png" "bmp"},
+ :sound-file-extensions #{"wav"}} 
 ;;
  {:data :some, :params {"->mk" [_ _ctx]}}
  
