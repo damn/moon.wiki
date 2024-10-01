@@ -2,6 +2,7 @@
 
 * component jump to source, show code, same like vars?
 * also `:private` ?
+* no schema / for ex. context only `->mk`, `destroy!`, and `:data`, `:doc` ? => check/assert/all components..
 
 # context
 ## ` :context/assets ` 
