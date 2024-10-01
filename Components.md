@@ -1,3 +1,6 @@
+# TODO 
+
+* component jump to source, show code, same like vars?
 
 # context
 ## ` :context/assets ` 
