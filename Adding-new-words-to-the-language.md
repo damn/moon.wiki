@@ -9,8 +9,6 @@
 
 * Update `doc/categories.edn`
 
-* Update `.vimrc`, restart vim.
+* Update `.vimrc` clojure syntax via `(->gdx-public-names-vimrc "output.file")` and restart editor
 
-* generate docs
-
-* ? 
+* generate docs: `sh doc/push`
