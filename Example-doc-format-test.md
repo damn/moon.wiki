@@ -1,3 +1,5 @@
+* this nice: https://clojure.org/api/cheatsheet
+
 # app
 <details>
  <summary> Vars </summary> 
