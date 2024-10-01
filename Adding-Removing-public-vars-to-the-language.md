@@ -12,3 +12,8 @@
 * Update `.vimrc` clojure syntax via `(->gdx-public-names-vimrc "output.file")` and restart editor
 
 * generate docs: `sh doc/push`
+
+
+# Ideas
+
+* viewport-width/height, tiledmap, grid2d, etc. Width/Height, add!
