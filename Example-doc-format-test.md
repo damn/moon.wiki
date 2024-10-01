@@ -1,4 +1,5 @@
 * this nice: https://clojure.org/api/cheatsheet
+* too many arrows `->actor` https://stuartsierra.com/2016/01/09/how-to-name-clojure-functions
 
 # app
 <details>
