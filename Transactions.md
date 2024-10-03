@@ -1,3 +1,5 @@
+## Entity
+
 * :e/assoc  
 * :e/assoc-in  
 * :e/create  
@@ -9,12 +11,17 @@
 * :tx/add-text-effect  
 * :tx/add-to-world  
 * :tx/apply-modifiers  
+* :tx/event  
+
+## Other
+* :tx/sound 
 * :tx/audiovisual  
 * :tx/creature  
 * :tx/cursor  
+
 * :tx/effect  
-* :tx/event  
-* :tx/item  
+
+
 * :tx/line-render  
 * :tx/msg-to-player  
 * :tx/pickup-item  
@@ -30,7 +37,7 @@
 * :tx/set-item-image-in-widget  
 * :tx/set-movement  
 * :tx/shout  
-* :tx/sound  
+ 
 * :tx/stack-item  
 * :tx.action-bar/add  
 * :tx.action-bar/remove  
