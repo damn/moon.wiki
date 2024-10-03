@@ -110,7 +110,14 @@
 
 # entity
 * :entity/alert-friendlies-after-duration  
+
+> Data: `:counter`/`:faction`. 
+> After timer is finished, destroys this entity and alerts friendly faction entities in radius 4 via `[tx/event :alert]`.
+
 * :entity/animation  
+
+> Every frame assoces `:entity/image` of the current animation frame! So do not use `:entity/image` with this...
+
 * :entity/body  
 * :entity/clickable  
 * :entity/delete-after-animation-stopped?  
