@@ -9,17 +9,3 @@
 * :entity/clickable  
 * :entity/delete-after-duration  
 * :entity/destroy-audiovisual  
-
-## Creature 
-
-* :entity/faction
-* :entity/skills  
-* :entity/state  
-* :entity/stats  
-* :entity/string-effect  
-* :entity/temp-modifier  
-* :entity/inventory
-* :entity/modifiers  
-
-## Projectile 
-* :entity/projectile-collision  
