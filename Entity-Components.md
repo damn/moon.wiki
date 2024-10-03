@@ -1,4 +1,3 @@
-## Shared 
 * :entity/image 
 * :entity/animation  
 
