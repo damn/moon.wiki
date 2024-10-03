@@ -23,6 +23,3 @@
 
 ## Projectile 
 * :entity/projectile-collision  
-
-## ? 
-* :entity/line-render
