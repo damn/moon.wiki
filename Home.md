@@ -11,12 +11,12 @@
 
 * So the main parts of the application are:
 
-    * 🗂️ properties db
+    * 📜 properties db
     * 🎮 libgdx application
 
-## 🗂️ properties db
+## 📜 properties db
 
-?
+The component.db namespace handles loading, validating, and managing a database of properties in a Clojure application, using EDN (Extensible Data Notation) for storage. It provides functions to load properties from a file, validate them, and store them in an in-memory db map, where each property is indexed by its property/id. The namespace also includes functionality to update, delete, and fetch properties, as well as migrate and transform properties using schemas and custom edn->value conversion logic. It ensures that data is persisted asynchronously to the original EDN file and can handle nested or related properties via schema-defined relationships.
 
 ## 🎮 libgdx application
 
