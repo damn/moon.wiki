@@ -1,27 +1,14 @@
-Hello
+# Outline of Architecture
+
+## app.start/-main
 
 ```clojure
-(defn start-app! [& {:keys [resources properties graphics screen-ks ui] :as config}]
-  (load-properties-db! properties)
-  (Lwjgl3Application. (proxy [ApplicationAdapter] []
-                        (create []
-                          (load-assets! resources)
-                          (load-graphics! graphics)
-                          (load-ui! ui)
-                          (load-screens! screen-ks))
-
-                        (dispose []
-                          (dispose! assets)
-                          (dispose-graphics!)
-                          (dispose-ui!)
-                          (dispose-screens!))
-
-                        (render []
-                          (ScreenUtils/clear black)
-                          (screen-render! (current-screen)))
-
-                        (resize [w h]
-                          (vp-update! (gui-viewport) [w h] :center-camera? true)
-                          (vp-update! (world-viewport) [w h])))
-                      (lwjgl3-app-config config)))
+(defn -main []
+  (db/load! config/properties)
+  (when SharedLibraryLoader/isMac
+    (dock-icon/set config/dock-icon)
+    (.set Configuration/GLFW_LIBRARY_NAME "glfw_async")
+    (.set Configuration/GLFW_CHECK_THREAD0 false))
+  (lwjgl3/application (application-listener)
+                      (lwjgl3/config config/lwjgl3)))
 ```
