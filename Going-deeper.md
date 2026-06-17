@@ -263,3 +263,24 @@ New `project.clj`:
   :uberjar-name "moon.jar"
   :main start)
 ```
+
+# 2. Step
+
+Copy java source files/resource files and note down commit.
+
+```
+cd ~/projects/libgdx/
+git pull
+git log backends/gdx-backend-lwjgl3
+commit 8f35bb0239a59587d200d1b9383d00532156e1f1
+Author: Berstanio <berstaniodev@gmail.com>
+Date:   Thu Jun 4 22:18:48 2026 +0200
+
+    Fix lwjgl3 OGG memory leak (#7808)
+```
+
+# Create branch
+
+```
+git checkout -b integrate
+```
