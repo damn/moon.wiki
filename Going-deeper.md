@@ -1,10 +1,10 @@
-# Commit ...
+# Dependency Overview
 
 ```
 lein deps :tree 
 ```
 
-Result:
+# Result:
 ```
  [com.badlogicgames.gdx/gdx-backend-lwjgl3 "1.14.2"]
    [com.badlogicgames.jlayer/jlayer "1.0.1-gdx"]
@@ -85,7 +85,7 @@ Result:
  [space.earlygrey/shapedrawer "2.6.0"]
 ```
 
-Observation:
+# Observation:
 libgdx Application/Gdx makes no sense.
 
 Make libgdx into _libraries_ not framework.
@@ -93,3 +93,7 @@ Make libgdx into _libraries_ not framework.
 The backend contains most of the code dependencies -> split into different libs.
 
 Take over main loop in clojure.
+
+# 1. Step
+
+Replace `[com.badlogicgames.gdx/gdx-backend-lwjgl3 "1.14.2"]` by its dependencies listed above from `lein deps :tree`.
