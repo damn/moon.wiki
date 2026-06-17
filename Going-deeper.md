@@ -284,3 +284,38 @@ Date:   Thu Jun 4 22:18:48 2026 +0200
 ```
 git checkout -b integrate
 ```
+
+# 10K LoC
+
+Too much -> leave as is.
+
+# Is just forms, ... start with count _locs ...
+
+```
+find src/ -name '*.clj' | xargs wc -l | sort -n
+
+   59 src//world_fns/uf_caves/last_steps.clj
+      60 src//levelgen_test/create.clj
+      60 src//moon/ui/inventory_window/create.clj
+      60 src//world_fns/uf_caves.clj
+      61 src//effect/target/damage.clj
+      61 src//moon/ui/inventory_window/create_cell.clj
+      62 src//dev/rename.clj
+      62 src//gdx/scenes/scene2d/ui/data_viewer_window.clj
+      62 src//moon/caves/helpers.clj
+      62 src//world_fns/modules/last_steps.clj
+      64 src//effect/target_all.clj
+      65 src//editor/widget/one_to_one/add_one_to_one_rows.clj
+      66 src//draw_on_world_viewport/draw_entities.clj
+      66 src//editor/widget/one_to_many/add_one_to_many_rows.clj
+      66 src//game/constants.clj
+      68 src//clojure/grid2d.clj
+      68 src//dev/loop.clj
+      68 src//effect/target_entity.clj
+      69 src//editor/window.clj
+      70 src//editor/map_widget_table.clj
+      71 src//gdx/draw_tiled_map/render_tile_layer.clj
+      88 src//dev/migrations.clj
+     113 src//gdx/draw_tiled_map/render_tile_layer/draw_tile.clj
+    9899 total
+```
