@@ -86,7 +86,10 @@ Result:
 ```
 
 Observation:
-libgdx Application/Gdx makes no sense
-Make libgdx into _libraries_ not framework
-The backend contains most of the code dependencies -> split into different libs
+libgdx Application/Gdx makes no sense.
+
+Make libgdx into _libraries_ not framework.
+
+The backend contains most of the code dependencies -> split into different libs.
+
 Take over main loop in clojure.
