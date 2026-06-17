@@ -84,3 +84,9 @@ Result:
  [org.nrepl/incomplete "0.1.0" :exclusions [[org.clojure/clojure]]]
  [space.earlygrey/shapedrawer "2.6.0"]
 ```
+
+Observation:
+libgdx Application/Gdx makes no sense
+Make libgdx into _libraries_ not framework
+The backend contains most of the code dependencies -> split into different libs
+Take over main loop in clojure.
